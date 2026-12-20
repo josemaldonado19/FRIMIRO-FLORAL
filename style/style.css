@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+/* VARIABLES Y PALETA DE COLORES FRIMIRO */
+:root{
+    --font-ppal: Cormorant, sans-serif;
+    --font-sec: Lato, sans-serif;
+    --headings: #25483F;
+    --text: #5D625C;
+    --accent: #ba1d3f;
+    --bg-ppal: #F8F5EF;
+    --bg-sec: #E1BEB7;
+}
+
+body{
+    background-color: var(--bg-ppal)
+}
+
+.logo{
+    height: 25vh;
+    width: auto;
+}
+
+/* TEXTOS */
+
+h1{    
+    font-family: var(--font-ppal);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--headings);
+}
+
+h2, h3, h4, h5, h6{
+    font-family: var(--font-ppal);
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--headings);
+}
+
+p{
+    font-family: var(--font-sec);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--text);
+}
+
+main img{
+    height: 40vh;
+    width: auto;
+}
+
+/* ERSLOGAN */
+
+.eslogan{
+    font-family: var(--font-sec);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--accent);
+
+}
+
+figcaption{
+    font-family: var(--font-sec);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--accent);
+}
+
+/* PAGES CONTACTO */
+
+.formulario{
+    font-family: var(--font-sec);
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text);    
+}
+
+/* PAGES NOSOTROS */
+
+.nuestros-valores{
+    font-family: var(--font-sec);
+    font-size: 1rem;   
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* eliminar vule */    
+
+a{
+    text-decoration: none;
+    font-family:var(--font-sec);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+ul{
+    list-style: none;
+}
+
+/* FOOTER */
+
+.texto-chico-centro{
+    font-family: var(--font-sec);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text);
+    text-align: center;
+}
+
+.rrss{
+    height: 3vh;
+    width: auto;
+}
